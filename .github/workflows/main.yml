@@ -1,0 +1,19 @@
+name: Deep Turf - Control diario
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verificar sitio web
+        run: |
+          curl --fail --silent --show-error --retry 3 https://deepturf.netlify.app/ -o pagina.html
+          grep -qi "DEEP TURF" pagina.html
+          echo "Deep Turf online correctamente"
