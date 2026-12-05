@@ -6,16 +6,29 @@ on:
     - cron: '0 12 * * *'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   actualizar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Ejecutar actualizacion
         run: python actualizar.py
 
+      - name: Guardar datos actualizados
+        run: |
+          git config user.name "Deep Turf Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f carreras.json ]; then
+            git add carreras.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Actualizacion diaria Deep Turf"
+              git push
+            fi
+          fi
