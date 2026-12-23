@@ -1,852 +1,7 @@
 {
-  "actualizado": "2026-12-22T09:51:05.158395-03:00",
+  "actualizado": "2026-12-23T09:51:18.918922-03:00",
   "fuente": "https://www.studbook.org.ar/reuniones/anotados",
   "carreras": [
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 1,
-      "premio": "Curtua Van (2018)",
-      "distancia": "1500m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "5a+g2",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "EL GRAN ROMAN (21 M, HELIOSTATIC (IRE))",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "EL SENTIMENTAL (21 M, LUCULLAN (USA))",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "HARD BOY (21 M, SUGGESTIVE BOY)",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "INDIO NAVAJO (21 M, SEEK AGAIN (USA))",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "LUNATICO BEST (21 M, BEST BOB)",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "MARC INCLUSO (21 M, MARCONI (USA))",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "ORCUS (21 M, MASK (USA))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "RANGELIO (21 M, HURRICANE CAT (USA))",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "TANO GUSTAVO (21 M, DABSTER (USA))",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "TIFON MOI (21 M, EL MOISES)",
-          "orden_fuente": "7"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 2,
-      "premio": "Origen Romano (2009)",
-      "distancia": "1000m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "h4ap",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "AMADA LOVE (22 H, TETAZE)",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "ATORRE (22 H, LE BLUES)",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "AUNTY JOHANA (22 H, DOC JOHN)",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "BABY ELIZABETH (22 H, QUIZ KID)",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "BALI LU (22 H, LUNATICO EMPEROR)",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "BLUE KEY (22 H, PANEGIRICO)",
-          "orden_fuente": "11"
-        },
-        {
-          "nombre": "CANDIDATA INTEGRA (22 H, CANDIDATO)",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "CIUDAD REAL (22 H, LE KEN)",
-          "orden_fuente": "13"
-        },
-        {
-          "nombre": "LA JOYERA (22 H, MR. MAGIC (USA))",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "LA LIZY (22 H, LIZARD ISLAND (USA))",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "LA TERKITA (22 H, EMPEROR RICHARD)",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "MUY PIOJOSA (22 H, CALABRO)",
-          "orden_fuente": "14"
-        },
-        {
-          "nombre": "SILVER GREY (22 H, ZENSATIONAL (USA))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "UPTOWN FUNK (22 H, NICHOLAS)",
-          "orden_fuente": "12"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 3,
-      "premio": "Gameiro (2011)",
-      "distancia": "1700m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "h3ap",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "AFORTUNADA HIT (23 H, HIT IT A BOMB (USA))",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "AGUS LLAN (23 H, LUCULLAN (USA))",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "CHAMUYADORA (23 H, PURO BLABLA)",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "FANATICA DE HONOR (23 H, LEGION DE HONOR)",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "GRAN MANDELA (23 H, INTERDETTO)",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "SITSI (23 H, DANIEL BOONE (BRZ))",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "TIZA (23 H, MOOTASADIR (GB))",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "ZAHA (23 H, CITYSCAPE (GB))",
-          "orden_fuente": "8"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 4,
-      "premio": "Jungle Emperor (2010)",
-      "distancia": "1000m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "4ap",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "BANDO RITUAL (22 M, RITUAL GAUCHO)",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "CHOLO CHUCK (22 M, CHERUBIN)",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "CORREDOR DREAM (22 M, UNBRIDLE'S DREAM (USA))",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "DON OSCAR (22 M, CANDIDATO)",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "ELSEPTIMOESDECALDERA (22 M, PRESAGIO KEY)",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "INCA BRUJO (22 M, FORTIFY (USA))",
-          "orden_fuente": "11"
-        },
-        {
-          "nombre": "LINKEAME (22 M, SAFETY CHECK (IRE))",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "MORE THAN LIGHT (22 M, MR. MAGIC (USA))",
-          "orden_fuente": "13"
-        },
-        {
-          "nombre": "OFICIO DE VIVIR (22 M, MUST GO ON)",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "SERPENTINO (22 M, SPRINGDOM)",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "SIR MACHO (22 M, LENCELOT)",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "TIO PILO (22 M, DANCING AGAIN)",
-          "orden_fuente": "14"
-        },
-        {
-          "nombre": "TUDOR DINASTY (22 M, DANIEL BOONE (BRZ))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "VURILOCHE (22 M, PATAQUES)",
-          "orden_fuente": "12"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 5,
-      "premio": "Clasico los Criadores (G2)",
-      "distancia": "2000m",
-      "pista": "Arena",
-      "categoria": "STK",
-      "condicion": "h3a+p",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "BEAUTY DE TRIOMPHE (20 H, CIMA DE TRIOMPHE (IRE))",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "FOGGY OF SONG (21 H, SIXTIES SONG)",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "GALARDONA (23 H, FORTIFY (USA))",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "GOTA CLARA SOS (23 H, MADE YOU LOOK (USA))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "LA WATSON (22 H, HURRICANE CAT (USA))",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "SAVE (22 H, SAFETY CHECK (IRE))",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "SIESTA (23 H, CITYSCAPE (GB))",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "TRENZA MORENA (23 H, MOOTASADIR (GB))",
-          "orden_fuente": "8"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 6,
-      "premio": "Emmanuel (2013)",
-      "distancia": "1600m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "6a+g1/2",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "BANDA DE LUNA (20 H, INCURABLE OPTIMIST (USA))",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "CATEDRATICO WARRIOR (20 M, VICTOR SECURITY)",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "CHUCK BOB (20 H, CHUCK BERRY)",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "DON LAZO (20 M, DADDY LONG LEGS (USA))",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "GRAND LEALTAD JET (20 M, GRAND REWARD (USA))",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "GRANMARIN (20 M, EMOCION KEY)",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "LA MAS PURA (20 H, ASPIRE (USA))",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "LAUREN NAK (20 M, ANAK NAKAL (USA))",
-          "orden_fuente": "11"
-        },
-        {
-          "nombre": "MAR MANSO (20 M, TREASURE BEACH (GB))",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "MODOSITA EVA (19 H, EVOCADO)",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "RABID HAWYER (20 M, RABID IN THE RYE)",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "ZAMBA SHINER (19 H, ART ATTACK)",
-          "orden_fuente": "12"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 7,
-      "premio": "Puente de Nantes (2023)",
-      "distancia": "2000m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "4a+g1",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "ADORABLE SPUN (22 M, LUCULLAN (USA))",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "AZUL CIELO (22 M, ANGIOLO)",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "BARRIO PARQUE (22 M, TREASURE BEACH (GB))",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "BIG CAPO (22 M, CAPOLICHO)",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "DANTESCO (22 M, CITYSCAPE (GB))",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "DORINDO TIME (22 M, ANNALS OF TIME (USA))",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "EL GARRAFA MORRIS (22 M, GOUVERNEUR MORRIS (USA))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "GUAPO ATRINCHERADO (22 M, LONG ISLAND SOUND (USA))",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "IMPREGNADO SR (22 M, SEÑOR CANDY (USA))",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "PUNTERO SOLO (22 M, EQUAL STRIPES)",
-          "orden_fuente": "7"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 8,
-      "premio": "Handicap Hipodromo de San Isidro",
-      "distancia": "1200m",
-      "pista": "Arena",
-      "categoria": "HCP",
-      "condicion": "4a+g3+",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "ANDER FIL (22 M, FILOSO EMPEROR)",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "ARCANUM (21 M, HORSE GREELEY (USA))",
-          "orden_fuente": "11"
-        },
-        {
-          "nombre": "COLOUR VISION (21 M, UNIVISION)",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "CURIOSO AZTECA (21 M, EMPIRE AZTEC)",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "DON CHAMAME (20 M, LONG ISLAND SOUND (USA))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "ESCAPE ROOM (21 M, IL CAMPIONE (CHI))",
-          "orden_fuente": "12"
-        },
-        {
-          "nombre": "EYES HAVE IT (19 M, IL CAMPIONE (CHI))",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "GARUFA MASK (21 M, MASK (USA))",
-          "orden_fuente": "14"
-        },
-        {
-          "nombre": "NONI LETAL (19 M, DON LETAL)",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "OPRESO (21 M, ENDORSEMENT (USA))",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "PAYUCANO (21 M, MASK (USA))",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "REDENTOR SCAT (21 M, KNOCKOUT (CHI))",
-          "orden_fuente": "15"
-        },
-        {
-          "nombre": "SEBI TORRES (19 M, ORPEN (USA))",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "SEEK WAVE (21 M, SEEK AGAIN (USA))",
-          "orden_fuente": "13"
-        },
-        {
-          "nombre": "SEÑOR DAN (20 M, SEÑOR CANDY (USA))",
-          "orden_fuente": "16"
-        },
-        {
-          "nombre": "ZEVI TIME (22 M, ANNALS OF TIME (USA))",
-          "orden_fuente": "4"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 9,
-      "premio": "Tomero (2016)",
-      "distancia": "1600m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "5a+g1",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "ABBOTT (21 M, HURRICANE CAT (USA))",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "AIROSA VEGA (20 H, NICETO VEGA)",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "BUENARDO (21 M, VAGABUNDO INC)",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "EL CEBOLLITA (21 M, FANTASTIC ROYALE)",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "EL CHARIZARD (21 M, LUCULLAN (USA))",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "EL LUCERITO (21 M, IL CAMPIONE (CHI))",
-          "orden_fuente": "11"
-        },
-        {
-          "nombre": "FREDY SPROUT (21 M, SOUTHERN CAT (CHI))",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "LE BUSTER (21 M, LE BLUES)",
-          "orden_fuente": "13"
-        },
-        {
-          "nombre": "LE QUOTIDIEN (21 M, LE KEN)",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "LIDO CRAFTSMAN (20 M, MASTERCRAFTSMAN (IRE))",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "LUK TEXANO (21 M, NASHVILLE TEXAN)",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "MORO (21 M, HI HAPPY)",
-          "orden_fuente": "14"
-        },
-        {
-          "nombre": "MY KINGDOM (21 M, DANIEL BOONE (BRZ))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "REE GALANTE (21 M, REELANTS)",
-          "orden_fuente": "12"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 10,
-      "premio": "Emocion Key (2015)",
-      "distancia": "1600m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "h5a+g2/3",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "COPADA GIRL (21 H, SUGGESTIVE BOY)",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "CURIOSA SUBVERSIVA (21 H, CURIOSO JOHAN)",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "DUBAI SAUZAN (21 H, DUBAI THUNDER (GB))",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "JESSIE'S GIRL (21 H, CIMA DE TRIOMPHE (IRE))",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "MELAN SONG (21 H, MALENCHINI)",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "NIEBLA PELIGROSA (21 H, DADDY LONG LEGS (USA))",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "PODOROSKA (21 H, LUCULLAN (USA))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "UNA ALMA DE LOCA (21 H, VASTAGO SALVAJE)",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "VALID MORA (20 H, VALID STRIPES)",
-          "orden_fuente": "1"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 11,
-      "premio": "Up One Step (2012)",
-      "distancia": "1200m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "m3ap",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "AROMO EN FLOR (23 M, ANGIOLO)",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "BESO TIME (23 M, ANNALS OF TIME (USA))",
-          "orden_fuente": "11"
-        },
-        {
-          "nombre": "CARIBE SUR (23 M, HAVE AT IT (USA))",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "CLASSIC NIK (23 M, NICODEMUS (USA))",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "CONDE DE MALIBU (23 M, MASK (USA))",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "COUNTRY TEXANO (23 M, NASHVILLE TEXAN)",
-          "orden_fuente": "12"
-        },
-        {
-          "nombre": "EVO PANCHITO (23 M, EVOCADO)",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "HEARTS ON FIRE (23 M, SIGFRID)",
-          "orden_fuente": "14"
-        },
-        {
-          "nombre": "LIMONERO (23 M, LE BLUES)",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "MR NACHO (23 M, MAGICAL TOUCH)",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "OJOS (23 M, GRAND REWARD (USA))",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "RARE TRIOMPHE (23 M, CIMA DE TRIOMPHE (IRE))",
-          "orden_fuente": "15"
-        },
-        {
-          "nombre": "RAS ABU (23 M, IL MERCATO)",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "RIO GUAPO (23 M, INTERDETTO)",
-          "orden_fuente": "13"
-        },
-        {
-          "nombre": "RIO MOYANO (23 M, INTERDETTO)",
-          "orden_fuente": "16"
-        },
-        {
-          "nombre": "SALVADOR GLORIOSO (23 M, GLORIOUS MOMENT)",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "TAKE ONE (23 M, JAPAN (USA))",
-          "orden_fuente": "17"
-        },
-        {
-          "nombre": "THE GREAT EQUAL (23 M, THE GREAT DAY)",
-          "orden_fuente": "18"
-        },
-        {
-          "nombre": "TRIGALES (23 M, MOOTASADIR (GB))",
-          "orden_fuente": "19"
-        },
-        {
-          "nombre": "UN JOLGORIO (23 M, SAFETY CHECK (IRE))",
-          "orden_fuente": "20"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 12,
-      "premio": "Top Maker (2019)",
-      "distancia": "1000m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "h4ag1",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "BEAUTIFUL TEXAS (22 H, NASHVILLE TEXAN)",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "BRUJA DREAM (22 H, UNBRIDLE'S DREAM (USA))",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "DOÑA TRICK (22 H, DON LATIGO)",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "ECOUTE MOI (22 H, LENOVO)",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "LA CELITA (22 H, FRESHER)",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "LA CLASSIC (22 H, MASK (USA))",
-          "orden_fuente": "11"
-        },
-        {
-          "nombre": "LEONADA CHAT (22 H, LEONADO)",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "LEOPARD FEET (22 H, TIGER FEET)",
-          "orden_fuente": "13"
-        },
-        {
-          "nombre": "MAGNANIMA MIA (22 H, MAGNANIMO VIE)",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "NUOVA FADE (22 H, FADE OUT)",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "QUITAPENAS (22 H, PUERTO ESCONDIDO)",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "SEISENA FRANK (22 H, GIDU (IRE))",
-          "orden_fuente": "14"
-        },
-        {
-          "nombre": "SOLO SE BAILAR (22 H, SPRINGDOM)",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "TATUADA SAR (22 H, SARDINERO)",
-          "orden_fuente": "12"
-        }
-      ]
-    },
-    {
-      "fecha": "22/12/2026",
-      "hipodromo": "La Plata",
-      "numero": 13,
-      "premio": "Presuroso Nov (2008)",
-      "distancia": "1200m",
-      "pista": "Arena",
-      "categoria": "ALW",
-      "condicion": "5-6ap",
-      "estado": "Anotados",
-      "ejemplares": [
-        {
-          "nombre": "ALEMANCITO KEY (21 M, MANICERO KEY)",
-          "orden_fuente": "3"
-        },
-        {
-          "nombre": "ALLEGEDLY (20 M, HURRICANE CAT (USA))",
-          "orden_fuente": "11"
-        },
-        {
-          "nombre": "BORGIANO (21 M, CALABRO)",
-          "orden_fuente": "2"
-        },
-        {
-          "nombre": "COSMIC FEST (21 M, COSMIC TRIGGER)",
-          "orden_fuente": "9"
-        },
-        {
-          "nombre": "ETERNITY GO (21 M, MUST GO ON)",
-          "orden_fuente": "5"
-        },
-        {
-          "nombre": "FAMA DE PISTOLERO (21 M, DADDY LONG LEGS (USA))",
-          "orden_fuente": "12"
-        },
-        {
-          "nombre": "FATIMO (21 M, VALID STRIPES)",
-          "orden_fuente": "8"
-        },
-        {
-          "nombre": "FURIOSO CATCH (20 M, FURIOUS KEY)",
-          "orden_fuente": "14"
-        },
-        {
-          "nombre": "FURTIVO (21 M, MR. MAGIC (USA))",
-          "orden_fuente": "1"
-        },
-        {
-          "nombre": "GRAN GESTO (21 M, GALAN DE CINE)",
-          "orden_fuente": "10"
-        },
-        {
-          "nombre": "HILARION SEGUNDO (21 M, RUSSIAN BLUE (IRE))",
-          "orden_fuente": "7"
-        },
-        {
-          "nombre": "NAVARRO SCAT (20 M, KNOCKOUT (CHI))",
-          "orden_fuente": "15"
-        },
-        {
-          "nombre": "NIÑO OCEANICO (21 M, SEAHENGE (USA))",
-          "orden_fuente": "6"
-        },
-        {
-          "nombre": "PIPINO MUSTAFA (21 M, BEST BOB)",
-          "orden_fuente": "13"
-        },
-        {
-          "nombre": "SALVO STAR (21 M, SANTILLANO)",
-          "orden_fuente": "16"
-        },
-        {
-          "nombre": "SIMBAD BAY (21 M, SIPAN DAGH)",
-          "orden_fuente": "4"
-        },
-        {
-          "nombre": "SOY DEL INTER (21 M, INTERACTION)",
-          "orden_fuente": "17"
-        },
-        {
-          "nombre": "SPARTAN HOLIDAY (21 M, SMART HOLIDAY)",
-          "orden_fuente": "18"
-        },
-        {
-          "nombre": "TAQUEÑO IMPROVISADO (20 M, MOST IMPROVED (IRE))",
-          "orden_fuente": "19"
-        },
-        {
-          "nombre": "TORRENTE LLIN JOY (21 M, ORACULO JOY)",
-          "orden_fuente": "20"
-        }
-      ]
-    },
     {
       "fecha": "23/12/2026",
       "hipodromo": "San Isidro",
@@ -1069,10 +224,6 @@
         {
           "nombre": "BLACK BOSS (20 M, HOLY BOSS (USA))",
           "orden_fuente": "3"
-        },
-        {
-          "nombre": "DEXTERETY (20 M, FORGE (GB))",
-          "orden_fuente": "5"
         },
         {
           "nombre": "DON MASTER (19 M, FULL MAST (USA))",
@@ -1336,10 +487,6 @@
           "orden_fuente": "8"
         },
         {
-          "nombre": "MINA SALVAJE (21 H, VASTAGO SALVAJE)",
-          "orden_fuente": "2"
-        },
-        {
           "nombre": "PUERTO ESMERALDA (20 H, PUERTO ESCONDIDO)",
           "orden_fuente": "7"
         },
@@ -1525,6 +672,2119 @@
         {
           "nombre": "YA LO DIJO CARLO (20 M, GRAND REWARD (USA))",
           "orden_fuente": "6"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 1,
+      "premio": "Casual Dream (2014)",
+      "distancia": "1200m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "m3ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMIGUITO GARUFA (23 M, TODO UN AMIGUITO)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "BRISTOL BOY (23 M, SUGGESTIVE BOY)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "EL LOCO WIZARD (23 M, PINBALL WIZARD)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "KYPRINOS (23 M, FORTIFY (USA))",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "LIZZARD VAN (23 M, LIZARD ISLAND (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "NAMASTE (23 M, MADE YOU LOOK (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "NUNCA TAXI (23 M, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "PEQUEÑO MILAGRO (23 M, MANIPULATOR (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "PIONYANG (23 M, NICODEMUS (USA))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "PNEUS DA PRAIA (23 M, PNEUMATIC (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "RECIFE (23 M, CARAVAGGIO (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "SIR LUIGI (23 M, DANIEL BOONE (BRZ))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 2,
+      "premio": "Comparsero (2016)",
+      "distancia": "1000m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "5a+g2/3",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "DON MOHICANO (21 M, SAFETY CHECK (IRE))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "EL PARADIGMA (21 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "EPOCH ERA (21 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "LIGHTNING BOLT (21 M, LE BLUES)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "PASADO DE COPAS (21 M, QUE VIDA BUENA)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "PRIPIOCA MIO (21 M, LUCKY ISLAND)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "SUNNY RAY (21 M, DON CHULLO)",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 3,
+      "premio": "Ajool (2019)",
+      "distancia": "1400m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "h4ag1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "BRAZAS (22 H, LONG ISLAND SOUND (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "COLMADA DE FLORES (22 H, STRATEGOS)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "EMPRESS LOVE (22 H, FORTIFY (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "HELENA GLOBAL (22 H, GLOBAL HUNTER)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "NOCHE DE GIN'S (22 H, HI HAPPY)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "QUEEN ELIZABETH TWO (22 H, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "SANKY (22 H, SEIZE (USA))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 4,
+      "premio": "El Fangote (2015)",
+      "distancia": "1200m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "h5a+g2/3",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "ALPHA PASION (21 H, LIZARD ISLAND (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "AMIGA DE DIA (21 H, TODO UN AMIGUITO)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "AMIGUITA MARTA (21 H, TODO UN AMIGUITO)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "CAMORRA (21 H, WINNING PRIZE)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "COQUET HIT (21 H, HIT IT A BOMB (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "FIESTERA CRAF (20 H, MASTERCRAFTSMAN (IRE))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "LA PORTALITA (21 H, PORTAL DEL ALTO)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "LUNA CURIOSA (21 H, SAFETY CHECK (IRE))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "PETRICOR STRIPES (21 H, JOHN F KENNEDY (IRE))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "RUDENS (20 H, ENDORSEMENT (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "SURGE LUZ (21 H, TREASURE BEACH (GB))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "THE LAST MAD (21 H, HIT IT A BOMB (USA))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 5,
+      "premio": "Colifato Novo (2025)",
+      "distancia": "1400m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "m3ag1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMANDI (23 M, EMOTION ORPEN)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "BAGUALON (23 M, MASK (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "DERBY DAY (23 M, MADE YOU LOOK (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "EMOTION TEYLOR (23 M, EMOTION ORPEN)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "ERMITAO (23 M, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "ESCAPE ESPECIAL (23 M, MADE YOU LOOK (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "KALONERI (23 M, UNCLE CHUCK (USA))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "MAKE CAMP (23 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "RYAN (BRZ) (23 M, OUTSTRIP (GB))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "SANDI GALAN (23 M, SANDINO RULER)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "SOBERANO BOONE (23 M, DANIEL BOONE (BRZ))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "TELEO (23 M, TREASURE BEACH (GB))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 6,
+      "premio": "El Atlantico (2017)",
+      "distancia": "1600m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "5a+g2/3",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMARROTO (21 M, DABSTER (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "BLUE DOLLAR (21 M, ORPEN (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "CELEBRATE HAT (21 M, HAT NINJA)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "EL GRAN ROMAN (21 M, HELIOSTATIC (IRE))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "ISKENDER (21 M, SEAHENGE (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "MIDNIGHT RUNNER (20 M, FORGE (GB))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "POLARIS E (21 M, SEMURIUS)",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 7,
+      "premio": "Zillion Stars (2022)",
+      "distancia": "1200m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "4ag2/3",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "CITY FOR SALE (22 M, CITYSCAPE (GB))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "ENGUALICHAO (22 M, ROMAN JOY)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "GRINGO BANDIDO (22 M, TOUAREG)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "HANNA (22 H, HOMAGE (USA))",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "HEROINA DEL SUR (22 H, LUCULLAN (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "MATUTE JOY (22 M, NICHOLAS)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "MUCHACHO CALAVERA (22 M, MASK (USA))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "NUESTRO (22 M, LEOFRIC (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "PACTO DE SANGRE (22 M, DADDY LONG LEGS (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "ROMAN FLAME (22 M, ROMAN JOY)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "THE NORTHMAN (22 M, CITYSCAPE (GB))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 8,
+      "premio": "Clasico Invasor (G3)",
+      "distancia": "1400m",
+      "pista": "Cesped",
+      "categoria": "STK",
+      "condicion": "3a+",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "BABY DADDY (23 M, DADDY LONG LEGS (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "CONCORD (21 M, REMOTE (GB))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "EARTH DAY (23 M, COSMIC TRIGGER)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "EL ERNESTO (19 M, SEÑOR CANDY (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "JOY CONQUISTADOR (23 M, ROMAN JOY)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "LUNFARDO (23 M, DADDY LONG LEGS (USA))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "ROY RIM (23 M, REMOTE (GB))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "SARGENTO MORRIS (22 M, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "TALENTED HIT (21 M, HIT IT A BOMB (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "THE GREAT TERMS (23 M, THE GREAT DAY)",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 9,
+      "premio": "Clasico Potri Pe",
+      "distancia": "1000m",
+      "pista": "Cesped",
+      "categoria": "STK",
+      "condicion": "h3a+",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMIGABLE (23 H, PNEUMATIC (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "DOÑA TAIFA (22 H, STRATEGOS)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "ESPOUSE (21 H, IL CAMPIONE (CHI))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "TEXANA RYE (22 H, NASHVILLE TEXAN)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "THE GREAT FANTASTIC (23 H, THE GREAT DAY)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "THE NEW STAR (20 H, LENOVO)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "YRIA (23 H, GRAND REWARD (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "ZAMBA GRANDE (22 H, GRAND REWARD (USA))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 10,
+      "premio": "Expressive Smart (2021)",
+      "distancia": "1000m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "4ag1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "ACA ESTOY YO (22 M, SEÑOR CANDY (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "ANGUSTIADO PASS (22 M, DISTINCTIV PASSION (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "CARNAVAL DE VENECIA (22 M, ANGIOLO)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "FRONTERIZO (22 M, HELIOSTATIC (IRE))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "MANNING (22 M, WINNING PRIZE)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "MASK BONITO (22 M, MASK (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "MOTORCITO (22 M, MARCONI (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "UQBAR (22 M, HURRICANE CAT (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "WILLIAM ORPEN (22 M, HIT IT A BOMB (USA))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 11,
+      "premio": "Elogiado (2018)",
+      "distancia": "1000m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "h4ag1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "ALBALINA (22 H, MASK (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "CAYETANA MAJA (22 H, STRATEGOS)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "CIUDAD ANIMAL (22 H, SANTILLANO)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "DE ESCAPADA (22 H, CITYSCAPE (GB))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "GIVE IT ALL (22 H, COSMIC TRIGGER)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "THUNDER TIME (22 H, ANNALS OF TIME (USA))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 12,
+      "premio": "Music Van (2013) (1er Turno)",
+      "distancia": "1200m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "h3ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "ADORA RIM (23 H, REMOTE (GB))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "BARBOTINA (23 H, FORTIFY (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "FLORALIA (23 H, VILLAGE KING)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "FLUTE MAGIC (23 H, DANIEL BOONE (BRZ))",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "JOY MARION (23 H, FORTIFY (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "MASQUEDIFICIL (23 H, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "MON AMOUR (23 H, SEAHENGE (USA))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "ONDA REAL HIT (23 H, HIT IT A BOMB (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "SOUND LADY (23 H, NICHOLAS)",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "TERESITA MITA (23 H, MOOTASADIR (GB))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "TINA'S RIDE (23 H, RERIDE (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "TUNDRA SIBERIANA (23 H, MOOTASADIR (GB))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "26/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 13,
+      "premio": "Music Van (2013) (2do Turno)",
+      "distancia": "1200m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "h3ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "BAILADORA COCO (23 H, LUCULLAN (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "BLUE EMULADA (23 H, NICHOLAS)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "DAISY BOONE (23 H, DANIEL BOONE (BRZ))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "ENTRECATA (23 H, IL MERCATO)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "ERA DIGITAL (23 H, IL CAMPIONE (CHI))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "JOY VANIDOSA (23 H, FORTIFY (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "LINDA ZENSACION (23 H, NICHOLAS)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "MOON WALK (23 H, SEÑOR CANDY (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "ONDA HIPPIE (23 H, IL MERCATO)",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "PRESSUERE QUEEN (23 H, MARKET RALLY (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "SEÑORA DE CAO (23 H, HI HAPPY)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "SWINDON (23 H, SEEK AGAIN (USA))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 1,
+      "premio": "Solo Un Momento",
+      "distancia": "1400m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h5a+g1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "CAPRICORNIANA (21 H, DANIEL BOONE (BRZ))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "ESTRICTAMENTE (21 H, SEEK AGAIN (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "EXTRA STRIPES (21 H, EQUAL STRIPES)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "MALIZIA (21 H, TANTOS AÑOS)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "METODICA (21 H, GRAND REWARD (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "PETITE ATLANTIQUE (21 H, EL ATLANTICO)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "PIU RIMOUT (21 H, REMOTE (GB))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 2,
+      "premio": "Balsamic",
+      "distancia": "1600m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "h4ag1/2",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "CUT ITZA (22 H, PETEN ITZA)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "DESDE VIÑA (22 H, LEOFRIC (USA))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "DOÑA NIRVANA (22 H, JOHN F KENNEDY (IRE))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "HI KOLL (22 H, HI HAPPY)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "K'ONGA (22 H, SUGGESTIVE BOY)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "LA PORTUARIA (22 H, DADDY LONG LEGS (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "LADYBUG (22 H, LE BLUES)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "PURA VICTORIA (22 H, ENDORSEMENT (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "TATTIANA RICH (22 H, EMPEROR RICHARD)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "THALIA (22 H, FORTIFY (USA))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 3,
+      "premio": "Dandy Van",
+      "distancia": "1400m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h6a+g3/4",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "ANA DE ARMAS (20 H, ANGIOLO)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "BIANCU BEACH (20 H, TREASURE BEACH (GB))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "BRAJI (20 H, LONG ISLAND SOUND (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "GNEISENAU (20 H, WINNING PRIZE)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "ILUSORA BOSS (19 H, HOLY BOSS (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "INSIDE DEEP (20 H, SEEK AGAIN (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "MANABITA (20 H, MALENCHINI)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "MODEL PRIZE (20 H, WINNING PRIZE)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "NAKAYAMA (20 H, SEÑOR CANDY (USA))",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "PLACIDA CAMPIONA (20 H, IL CAMPIONE (CHI))",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "SEÑORA MAGA (20 H, SEÑOR CANDY (USA))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 4,
+      "premio": "Acteon",
+      "distancia": "1600m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "m3ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "DON CHIMI (23 M, DADDY LONG LEGS (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "GLORIOSO GEM (23 M, SANTILLANO)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "HERMES RIDE (23 M, RERIDE (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "HOLA TEACHER (23 M, IL MERCATO)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "JORGINHO (23 M, SEEK AGAIN (USA))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "PROUD TIME (23 M, ANNALS OF TIME (USA))",
+          "orden_fuente": "13"
+        },
+        {
+          "nombre": "REI DE COPAS (BRZ) (23 M, OUTSTRIP (GB))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "ROBERT HIT (23 M, HIT IT A BOMB (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "SAM DADDY (23 M, DADDY LONG LEGS (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "SARKANY (23 M, SUGGESTIVE BOY)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "THUNDER BOMB (23 M, HIT IT A BOMB (USA))",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "TU MAR (23 M, JURABAS TU)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "UNCLE CAT (23 M, PNEUMATIC (USA))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 5,
+      "premio": "Shampain",
+      "distancia": "1000m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "6a+g1/2",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "CEZANNE (20 M, LENOVO)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "CUMPARSERO KEY (19 M, FORZA KEY)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "EL ABROJO (19 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "KLISHCO (20 M, HOMAGE (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "MAMBEANDO (19 M, SANTILLANO)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "MANI TUEF (20 M, MANIPULATOR (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "QUE PRETEXTO (20 M, QUE VIDA BUENA)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "ULTRA FAN (20 M, EL MACHITO)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "WINDY STORM (20 M, LENOVO)",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 6,
+      "premio": "Seteado Joy",
+      "distancia": "1200m",
+      "pista": "Cesped",
+      "categoria": "ALW",
+      "condicion": "4ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMIGUITO MAIPUENSE (22 M, TODO UN AMIGUITO)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "CRIMINAL (22 M, LE BLUES)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "EL AGUARA GUAZU (22 M, LIZARD ISLAND (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "EL GRAN AUGUSTO (22 M, LAURELIANO)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "HACHEN (22 M, MOOTASADIR (GB))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "HITO HISTORICO (22 M, DANIEL BOONE (BRZ))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "KING BONDADOSO (22 M, KING OF SALE)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "MARC AMAZON (22 M, MARCONI (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "NEGRO OSCAR (22 M, MR. MAGIC (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "PRA KASH (22 M, WHAT A MESS)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "QUE GLORIOSO (22 M, QUE ME DICES)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "TANGUERO (22 M, AP CANDY)",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 7,
+      "premio": "Land Lee",
+      "distancia": "1600m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h3ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMA GOZUA (23 H, LE BLUES)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "CELINE STYLE (23 H, EQUAL STRIPES)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "CONI AMAZONA (23 H, MARCONI (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "HISTORIETAS (23 H, DADDY LONG LEGS (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "JOYA PORTEÑA (23 H, PUERTO ESCONDIDO)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "LA RESILIENCIA (23 H, ESPIRITU LIBRE)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "MISS HARMONY (23 H, UNCLE CHUCK (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "MISS WORD (23 H, FLESH FOR FANTASY)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "ROSITA LA PISTOLERA (23 H, SEAHENGE (USA))",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "TRAMONTANA DAY (23 H, COOL DAY)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "WHAT A WARRIOR (23 H, PLATINUM WARRIOR (IRE))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 8,
+      "premio": "Rugiente",
+      "distancia": "900m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "m2ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "CIELO TRIUNFAL (24 M, STRATEGOS)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "EL ALEBRIJE (24 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "EL GRAN SOÑADOR (24 M, SEA DOG)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "FIRST AMIGO (24 M, FIEL AMIGO)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "ILUSTRADOR ROMANO (24 M, UNCLE CHUCK (USA))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "ONLY HEAVEN (24 M, BACKYARD HEAVEN (USA))",
+          "orden_fuente": "13"
+        },
+        {
+          "nombre": "PRINCIPE SHRECK (24 M, SHRECK)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "QUIEN TE VIERA (24 M, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "RELOJEAME (24 M, MASK (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "SEMIAMARGO (24 M, SPRINGDOM)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "SOLAPADO (24 M, IVAR (BRZ))",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "THE THANK BLUE (24 M, LUTHIER BLUES)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "TIME TEST (24 M, MOOTASADIR (GB))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 9,
+      "premio": "Frazier (BRZ)",
+      "distancia": "1200m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "6a+g1/2",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMIGUITO CAMINANTE (20 M, TODO UN AMIGUITO)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "EL GRAN POLOLO (18 M, MR. MAGIC (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "FANTASTIC ISLAND (20 M, LIZARD ISLAND (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "FROOM (20 M, HOLY BOSS (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "HORSE REAL (19 M, HORSE GREELEY (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "INSTITUTO (20 M, FORGE (GB))",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "NONNO BLUE (20 M, RUSSIAN BLUE (IRE))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 10,
+      "premio": "El Mejor Recuerdo",
+      "distancia": "900m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h2ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMIGUITA BOTONA (24 H, TODO UN AMIGUITO)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "COPA DE TEQUILA (24 H, TE INVITO UNA COPA)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "FULL MARSELLESA (24 H, FULL MAST (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "GAZUL (24 H, SEIZE (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "PRINCESA DE GALES (24 H, MADE YOU LOOK (USA))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "SINESTESIA (24 H, SPRINGDOM)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "STRACCIATELLA (24 H, MANIPULATOR (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "TAN INGRATA (24 H, MOOTASADIR (GB))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "THE GREAT CLETTE (24 H, THE GREAT DAY)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "THE GREAT CURSI (24 H, THE GREAT DAY)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "TONTAS CARTAS (24 H, GRAND REWARD (USA))",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "YASHKA (24 H, SEEK AGAIN (USA))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 11,
+      "premio": "Endor Rye",
+      "distancia": "1200m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h3ag1/2",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMIGUITA CASUAL (23 H, TODO UN AMIGUITO)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "CANDYLEJAS (23 H, SEÑOR CANDY (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "CRAZY TRAIN (23 H, REMOTE (GB))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "GUIBELA (23 H, REMOTE (GB))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "LA FIGURILLA (23 H, EMOTION ORPEN)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "LADY GAMUZA (23 H, LENCELOT)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "LADY MACALLAN (23 H, MASK (USA))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 12,
+      "premio": "Clasico Ayacucho (G3)",
+      "distancia": "2500m",
+      "pista": "Arena",
+      "categoria": "STK",
+      "condicion": "4a+",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMUNI (22 M, TETAZE)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "EL ESTANCIERO (20 M, FIRE SLAM (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "HI DOLFI (22 M, HI HAPPY)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "NASSAU (22 M, FORGE (GB))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "Q CULPEO (20 M, FORTY ONE)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "THOR MEDINA (22 M, MOOTASADIR (GB))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 13,
+      "premio": "Clasico Jorge A. Ricardo",
+      "distancia": "1200m",
+      "pista": "Arena",
+      "categoria": "STK",
+      "condicion": "4a+",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "APPROVAL CAT (21 M, ENDORSEMENT (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "BLACK STRIPES (21 M, EQUAL STRIPES)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "DECAN DALL (20 M, VICTOR SECURITY)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "EL EPECUEN (20 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "EYNARD (20 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "HIT IT A BOU (22 M, HIT IT A BOMB (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "MANCHINI (22 M, MALENCHINI)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "ORO AZTECA (21 M, EMPIRE AZTEC)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "PRINCIPE SOÑADO (19 M, FRAGOTERO)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "SAY IT FAST (21 M, COSMIC TRIGGER)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "SENSACIONAL PRIZE (22 M, WINNING PRIZE)",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 14,
+      "premio": "Galan Gales",
+      "distancia": "1000m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h4ag2/3",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "DONA CUCHA (22 H, STORM EMBRUJADO)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "FELINE FORGE (22 H, FORGE (GB))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "GUAPA PASEA (22 H, LEOFRIC (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "PACKAM (22 H, DADDY LONG LEGS (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "STRANGER KEY (22 H, STRATEGOS)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "WHITE LOTUS (22 H, DADDY LONG LEGS (USA))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 15,
+      "premio": "Billion",
+      "distancia": "1800m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "4ag1/2",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "BEST ASH (22 M, TREASURE BEACH (GB))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "DON CHAMUYO (22 M, JOHN F KENNEDY (IRE))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "ESTOY LLAMANDO (22 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "EXCELLENT CHAMP (22 M, COSMIC TRIGGER)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "MARC HE CUTE (22 M, MARCONI (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "MOTIVOS (22 M, UNCLE MO (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "NIKOLAI D (22 M, DADDY LONG LEGS (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "NO ME ACUERDO (22 M, PUERTO ESCONDIDO)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "THE GUANTECITO (22 M, TREASURE BEACH (GB))",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "TRUE FOR SALE (22 M, TRUE CAUSE (USA))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 16,
+      "premio": "Keen",
+      "distancia": "1000m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "5a+g1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "ANDRESITO NIC (19 M, LUCKY ISLAND)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "BRUTAL B (21 M, ANGIOLO)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "CEO SHAMARDAL (21 M, HOLY BOSS (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "CRAZY RIDE (21 M, RERIDE (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "CUMPITA TOM (21 M, TOMERO)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "ELITE RIMOUT (20 M, REMOTE (GB))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "FUERA DIABLO (21 M, TOUAREG)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "INTRESS (21 M, TRUE CAUSE (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "ROMAN NOW (21 M, ULTIMA VUELTA)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "TEXAÑOSO (21 M, NASHVILLE TEXAN)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "URUAPAN (21 M, SUGGESTIVE BOY)",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "28/12/2026",
+      "hipodromo": "Palermo",
+      "numero": 17,
+      "premio": "J Be Tom",
+      "distancia": "1600m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h4ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "ANSIAS DE AMOR (22 H, COSMIC TRIGGER)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "BEAUTYFUL WIN (22 H, WINNING PRIZE)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "CALMA OTOÑAL (22 H, FORTIFY (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "DONA TERRA (22 H, LUCULLAN (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "HAROMI OTHER (22 H, ANY OTHER TRICK)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "HI PARTY (22 H, HI HAPPY)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "HOSTIA (22 H, TREASURE BEACH (GB))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "IMPERCEPTIBLE (22 H, SEÑOR CANDY (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "LAURELINA (22 H, NICHOLAS)",
+          "orden_fuente": "1"
+        },
+        {
+          "nombre": "LEPRA BETY (22 H, LONG ISLAND SOUND (USA))",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "MY FIRST LOVE (22 H, TREASURE BEACH (GB))",
+          "orden_fuente": "7"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 1,
+      "premio": "Demorado (ALT)",
+      "distancia": "1400m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h4ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "ANGEL DE LA GUARDA (22 H, SEAHENGE (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "CHICA TOP (22 H, NEVER SO FEW (IRE))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "INDIA PACIFICA (22 H, LONG ISLAND SOUND (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "INNOCENT LADY (22 H, FORTIFY (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "LA BAMBARA (22 H, HI HAPPY)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "PRECIOUS MIND (22 H, TREASURE BEACH (GB))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "PRETTY CATALINA (22 H, HAT NINJA)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "STREET GARDEN (22 H, ENDORSEMENT (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "THE GREAT CARRY (22 H, THE GREAT DAY)",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 2,
+      "premio": "Primavera Mora (2013)",
+      "distancia": "1200m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "5a+g1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "BATTY FANTASY (21 M, FLESH FOR FANTASY)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "CHE SALTEÑO (21 M, ZENSATIONAL (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "GATO ALABADO (21 M, HURRICANE CAT (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "JUBILEO (21 M, SEAHENGE (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "LIMONERO JOY (21 M, FORTIFY (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "NAPOLEON PLUS (21 M, ENGELHARD)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "OINGO BOINGO (BRZ) (21 M, DROSSELMEYER)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "TRIGGER CUTE (21 M, COSMIC TRIGGER)",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 3,
+      "premio": "Star Of The City (2015) (ALT)",
+      "distancia": "1600m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h4ag1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "COUNTING STARS (22 H, STRATEGOS)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "CUT ITZA (22 H, PETEN ITZA)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "EXPRESS BEACH (22 H, TREASURE BEACH (GB))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "PURA STRATEGIA (22 H, STRATEGOS)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "SWEET VERY SWEET (22 H, ENDORSEMENT (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "XANGAI (BRZ) (22 H, GLORIA DE CAMPEAO (BRZ))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 4,
+      "premio": "Haras Trinidad (ALT)",
+      "distancia": "1400m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "4ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "CAT OF THE WEST (22 M, SOUTHERN CAT (CHI))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "CODICIADO STRIPES (22 M, VALID STRIPES)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "DON LAGO (22 M, FORTIFY (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "EL CARLONCHO (22 M, IN THE DARK)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "EPSILON SI (22 M, SILENTIO (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "LEON DE PLATA (22 M, TREASURE BEACH (GB))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "SANMANI (22 M, INTERDETTO)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "SANTO FRANK (22 M, GIDU (IRE))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "SECURITY CHIMBO (22 M, VICTOR SECURITY)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "TRIOMPHE TRUE (22 M, CIMA DE TRIOMPHE (IRE))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 5,
+      "premio": "Miss Pinky (2012)",
+      "distancia": "1200m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h5a+g1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AMOR PRIMAVERAL (21 H, STAR IN YOU)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "COOL NIGHT (21 H, COSMIC TRIGGER)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "HELLO MOI (21 H, EL MOISES)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "LA EUROCOPA (21 H, SAFETY CHECK (IRE))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "NOHEMI (21 H, TREASURE BEACH (GB))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "RE PERUGIA RYE (21 H, REMOTE (GB))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "RED CAMILA (21 H, LUCULLAN (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "ROBALES LA PLATA (21 H, WINNING PRIZE)",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "THAT'S LIFE (21 H, HAT NINJA)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "TURQUITA GLORY (21 H, GLORY SEATTLE)",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 6,
+      "premio": "Handicap Contraventora",
+      "distancia": "1800m",
+      "pista": "Arena",
+      "categoria": "HCP",
+      "condicion": "h4a+",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "CAMIONETTE (22 H, FORTIFY (USA))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "DOÑA SLUSAN (USA) (22 H, AUDIBLE)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "DOÑA SUPER (20 H, DADDY LONG LEGS (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "HIDDEN VISION (21 H, PUERTO ESCONDIDO)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "LUMINICA ES (20 H, TRUE CAUSE (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "MOTO NINJA (22 H, HAT NINJA)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "SLEW OF HOPE (20 H, FORGE (GB))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 7,
+      "premio": "Con Brio (GB)",
+      "distancia": "1200m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "6a+g3+",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AGUA CLARISIMA (19 H, INTERDETTO)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "ARENALEJO (20 M, ANGIOLO)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "CRISPADO KEY (18 M, KEY DEPUTY (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "EL COBRA KAI (20 M, COSMIC TRIGGER)",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "EL SINSACATE (19 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "FINSONIUS (19 M, INTERACTION)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "HARLEM BLUES (17 M, ORPEN (USA))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "HOLY VALLEY (20 H, HOMAGE (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "NORGE (BRZ) (20 M, AGNES GOLD (JPN))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "QATAR CHAMPION (20 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "SICARIO (19 M, BUEN VERSO)",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 8,
+      "premio": "Carcelero",
+      "distancia": "1200m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "m3ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "CHE CITY (23 M, CITYSCAPE (GB))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "HUBERT (23 M, HOMAGE (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "INTREPIDO (23 M, WILLANDER)",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "MISTER MANDINGA (23 M, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "OTOÑO IRLANDES (23 M, SOVEREIGN (IRE))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "PASSAPORTO (23 M, PAISES BAJOS)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "PORT ORANGE (23 M, MASK (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "RIGHT MOI (23 M, EL MOISES)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "SINGLONI (23 M, MARCONI (USA))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 9,
+      "premio": "Maximiana (2025) (ALT)",
+      "distancia": "1600m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "4ag1",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "BIG SPIRIT (22 M, NEVER SO FEW (IRE))",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "LE MAVERICK (22 M, LE BLUES)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "LINDO BENICIO (22 M, CITYSCAPE (GB))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "RICHARLISON (22 M, QUIET BRAZILIAN)",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "SYLBIANO (22 M, FORTIFY (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "TOTTENHAM (22 M, TREASURE BEACH (GB))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "TREN EXPRESO (22 M, MOOTASADIR (GB))",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 10,
+      "premio": "Top Juliette (2014)",
+      "distancia": "1300m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "5a+g2",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "DON CACIQUE (21 M, GLORY SEATTLE)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "DON TIBERIO (21 M, TODO UN AMIGUITO)",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "DON TRAMO (21 M, ORPEN (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "ENGLEDIVE (21 M, IL CAMPIONE (CHI))",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "GRANDE HIT (21 M, HIT IT A BOMB (USA))",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "INMATERIAL (21 M, DADDY LONG LEGS (USA))",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "JANO RIM (21 M, REMOTE (GB))",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "PURE DABSTER (21 M, DABSTER (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "RICCIONE (21 M, FULL MAST (USA))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "THE GUARDIAN (21 M, TREASURE BEACH (GB))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "WHAT'SAPP (21 M, COSMIC TRIGGER)",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "WINNING DANCE (21 M, WINNING PRIZE)",
+          "orden_fuente": "1"
+        }
+      ]
+    },
+    {
+      "fecha": "30/12/2026",
+      "hipodromo": "San Isidro",
+      "numero": 11,
+      "premio": "La Sureté",
+      "distancia": "1200m",
+      "pista": "Arena",
+      "categoria": "ALW",
+      "condicion": "h3ap",
+      "estado": "Anotados",
+      "ejemplares": [
+        {
+          "nombre": "AL MESSILA (23 H, IL MERCATO)",
+          "orden_fuente": "2"
+        },
+        {
+          "nombre": "ALMOFALA (23 H, SEÑOR CANDY (USA))",
+          "orden_fuente": "4"
+        },
+        {
+          "nombre": "ANOCHE (23 H, HAVE AT IT (USA))",
+          "orden_fuente": "7"
+        },
+        {
+          "nombre": "BEAUTIFUL BAR (23 H, FORGE (GB))",
+          "orden_fuente": "11"
+        },
+        {
+          "nombre": "BUCANERA E (23 H, SEMURIUS)",
+          "orden_fuente": "8"
+        },
+        {
+          "nombre": "CRUZ AL SUR (23 H, STRATEGOS)",
+          "orden_fuente": "9"
+        },
+        {
+          "nombre": "ISLA PELUQUIN OCA (23 H, STORM PELUQUIN)",
+          "orden_fuente": "10"
+        },
+        {
+          "nombre": "LAGUNA PRIZE (23 H, LAGO OSORNO)",
+          "orden_fuente": "14"
+        },
+        {
+          "nombre": "MADAME CLICQUOT (23 H, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "6"
+        },
+        {
+          "nombre": "MUSICA ANCESTRAL (23 H, LIZARD ISLAND (USA))",
+          "orden_fuente": "12"
+        },
+        {
+          "nombre": "QUEEN OF IRELAND (23 H, GOUVERNEUR MORRIS (USA))",
+          "orden_fuente": "3"
+        },
+        {
+          "nombre": "RE SEVERINE (23 H, REMOTE (GB))",
+          "orden_fuente": "13"
+        },
+        {
+          "nombre": "SIN MIEDO (23 H, SEIZE (USA))",
+          "orden_fuente": "5"
+        },
+        {
+          "nombre": "SNOW (23 H, FORGE (GB))",
+          "orden_fuente": "1"
         }
       ]
     }
